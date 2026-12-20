@@ -1,0 +1,1 @@
+import{a as r,b as i,e}from"./chunk-BC4F6EFM.js";import{Xa as a,v as t}from"./chunk-CJHNPDMO.js";var p={providers:[t(),a()]};var n=new URLSearchParams(location.search),s=n.has("ngmodule")?import("./chunk-LLIOHY2B.js").then(({AppModule:o})=>i().bootstrapModule(o)):n.has("forms")?import("./chunk-PBANJOZO.js").then(({FormsCheck:o})=>r(o,p)):r(e,p);s.catch(o=>console.error(o));
